@@ -2,7 +2,7 @@
   "name": "hackaton_sistema_gestao_emails",
   "version": "1.0.0",
   "type": "module",
-  "description": "",
+  "description": "Sistema de Gestão de E-mails com backend em Node.js e Prisma.",
   "main": "dist/server.js",
   "scripts": {
     "dev": "tsx watch src/server.ts",
@@ -12,7 +12,12 @@
     "type": "git",
     "url": "git+https://github.com/RodrigoCardoso-Git/Hackaton_Sistema_Gestao_Emails.git"
   },
-  "keywords": [],
+  "keywords": [
+    "prisma",
+    "typescript",
+    "express",
+    "hackaton"
+  ],
   "author": "",
   "license": "ISC",
   "bugs": {
@@ -20,7 +25,7 @@
   },
   "homepage": "https://github.com/RodrigoCardoso-Git/Hackaton_Sistema_Gestao_Emails#readme",
   "dependencies": {
-    "@prisma/client": "^7.1.0",
+    "@prisma/client": "^6.0.0",
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.5",
     "express": "^5.2.1",
@@ -33,7 +38,7 @@
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^24.10.1",
-    "prisma": "^7.1.0",
+    "prisma": "^6.0.0",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   }
